@@ -1,0 +1,10 @@
+Fichiers d’essai pour « Le guide ultime de Grok Bot »
+Tous les noms, entreprises, adresses, montants et textes sont inventés.
+
+Chapitre 2 (première tâche confiée) : Devis_exemple.docx
+Chapitre 3 (première vraie tâche) : Lettre_exemple_delais.docx
+Chapitre 4 (test de typographie) : Test_Typographie_v1.0.docx – corrigé : Corrige_Test_Typographie.docx
+Chapitre 4 (premier test avec trois erreurs) : Devis_exemple_trois_erreurs.docx – corrigé : Corrige_Devis_exemple_trois_erreurs.docx
+Chapitre 7 (vérificateur de mentions obligatoires) : Devis_test_1.docx à Devis_test_3.docx – corrigé : Corrige_Devis_test.docx
+
+Ne donnez pas les corrigés au bot.
